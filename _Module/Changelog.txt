@@ -1,0 +1,6 @@
+CGFR v1.5.7.0 :
+
+- Updated for game version 1.5.7. One download now works for game versions 1.5.7, 1.4.8 and 1.4.7.
+- MCM is no longer a hard requirement. If MCM is not installed, use the ModConfiguration.xml file to configure the mod.
+- Debug messages ("Logging for debugging") are now written to a log file in Modules\ChildrenGrowFasterRedux\logs instead of the screen.
+- Removed the unneeded StoryMode dependency.

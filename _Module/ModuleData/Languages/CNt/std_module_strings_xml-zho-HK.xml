@@ -4,35 +4,27 @@
 		<tag language="繁體中文" />
 	</tags>
 	<strings>
-		<string id="CGFR_ufs59VVy" text="兒童快速成長 重製版 加載成功。" />
-		<string id="CGFR_S7CDl3Ac" text="{randomChild.Name} 獲得了特性 {randomTrait.Name}，等級為 {randomTraitLevel}！" />
 		<string id="CGFR_YYayWvdK" text="兒童快速成長 重製版" />
 		<string id="CGFR_5GjemDpY" text="兒童成長速度設置" />
 		<string id="CGFR_xpz8K0H5" text="成長率" />
-		<string id="CGFR_1ZWhgRlk" text="兒童的生長速度。 1 = 正常速率； 2 = 速度快兩倍； 3 = 成長率快三倍，以此類推。 [預設值：2]" />
+		<string id="CGFR_1ZWhgRlk" text="兒童的生長速度。 1 = 正常速率； 2 = 速度快兩倍； 3 = 成長率快三倍，以此類推。小於 1 的數值會減慢成長。 [預設值：2]" />
+		<string id="CGFR_xJ1yLMuy" text="僅影響玩家氏族的孩子" />
+		<string id="CGFR_IOUT6bW1" text="模組僅影響玩家氏族孩子的成長速度。如果下方「僅影響玩家的孩子」選項也啟用，則此選項將不起作用。啟用「影響所有人」時此選項會被忽略。[預設值: 假]" />
 		<string id="CGFR_88NRzszQ" text="僅影響玩家的孩子" />
-		<string id="CGFR_s9e0XtHk" text="模組僅影響玩家孩子的成長速度。[默認值: 假]" />
+		<string id="CGFR_s9e0XtHk" text="模組僅影響玩家孩子的成長速度。啟用「影響所有人」時此選項會被忽略。[默認值: 假]" />
 		<string id="CGFR_MYAPs8YR" text="兒童即時成長" />
 		<string id="CGFR_vMl3gSRM" text="兒童將立即成長為成年人。[默認值: 假]" />
 		<string id="CGFR_fdWNNbDe" text="影響所有人" />
-		<string id="CGFR_XFONu6ZR" text="成長速度影響所有兒童和所有成年人。使用下方選項保護主角。[默認值: 假]" />
+		<string id="CGFR_XFONu6ZR" text="成長速度影響所有兒童以及所有成年人（覆蓋針對兒童的「僅玩家/僅氏族」選項）。使用下方的「將主角排除在成年人老化之外」來保護主角。[默認值: 假]" />
 		<string id="CGFR_kYpzWk1A" text="將主角排除在成年人老化之外" />
 		<string id="CGFR_qJk7L9rN" text="啟用「影響所有人」時，主角不受加速老化影響。[默認值: 假]" />
-		<string id="CGFR_IXejEQz9" text="隨機特性" />
-		<string id="CGFR_LAO16M20" text="玩家孩子的隨機特性" />
-		<string id="CGFR_7aDvIEFA" text="為玩家的孩子啟用隨機特性。[默認值: 假]" />
-		<string id="CGFR_P7mRMhWb" text="特性概率" />
-		<string id="CGFR_eF4AlwLL" text="兒童獲得隨機特性的概率（以百分比表示）。[默認值: 5]" />
-		<string id="CGFR_RoM13YnQ" text="添加下一個特性之間的天數" />
-		<string id="CGFR_nOUVxHZI" text="自上次添加特性以來需要經過多少天才能嘗試添加下一個特性？請記住，要添加下一個特性，必須滿足“特性概率”值。[默認值: 10]" />
 		<string id="CGFR_vF2aVt8N" text="懷孕時長（Harmony 補丁）" />
 		<string id="CGFR_daNt7nlf" text="啟用可調節的懷孕時長" />
-		<string id="CGFR_WcwRhJm0" text="必須啟用此功能才能使用下面的滑塊。此功能將啟用 Harmony Postfix 補丁，因此在啟用之前，請檢查是否有其他模組調整了懷孕時長。可能已經有其他模組實現了相同的功能。[默認值: 假]" />
+		<string id="CGFR_WcwRhJm0" text="必須啟用此功能才能使用下面的滑塊。此功能會對 DefaultPregnancyModel.PregnancyDurationInDays 套用 Harmony Postfix 補丁，因此在啟用之前，請檢查是否有其他模組調整了懷孕時長。[默認值: 假]" />
 		<string id="CGFR_yvgrrQcd" text="調整懷孕時長" />
 		<string id="CGFR_DlU01AjN" text="調整孩子出生所需的天數。[默認值: 36]" />
-		<string id="CGFR_DBnFt8A9" text="兒童特性數量檢查" />
-		<string id="CGFR_kJimhLwp" text="兒童需要擁有多少個特性，模組才會停止檢查是否可以添加新特性？[默認值: 3]" />
-		<string id="CGFR_xJ1yLMuy" text="僅影響玩家氏族的孩子" />
-		<string id="CGFR_IOUT6bW1" text="模組僅影響玩家氏族孩子的成長速度。如果下方「僅影響玩家的孩子」選項也啟用，則此選項將不起作用。[預設值: 假]" />
+		<string id="CGFR_Tq4nW8z" text="技術設定" />
+		<string id="CGFR_hR2mK7d" text="除錯日誌" />
+		<string id="CGFR_b9XvLp3" text="除錯日誌（僅限英文）。[ 預設：停用 ]" />
 	</strings>
 </base>

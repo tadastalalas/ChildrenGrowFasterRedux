@@ -4,35 +4,27 @@
 		<tag language="Polski" />
 	</tags>
 	<strings>
-		<string id="CGFR_ufs59VVy" text="Dzieci Rosną Szybciej Redux załadowano pomyślnie." />
-		<string id="CGFR_S7CDl3Ac" text="{randomChild.Name} zdobył cechę {randomTrait.Name} na poziomie {randomTraitLevel}!" />
 		<string id="CGFR_YYayWvdK" text="Dzieci Rosną Szybciej Redux" />
 		<string id="CGFR_5GjemDpY" text="Ustawienia tempa wzrostu dzieci" />
 		<string id="CGFR_xpz8K0H5" text="Tempo wzrostu" />
-		<string id="CGFR_1ZWhgRlk" text="Tempo wzrostu dzieci. 1 = normalne tempo; 2 = dwukrotnie szybsze; 3 = trzykrotnie szybsze tempo wzrostu itd. [Domyślnie: 2]" />
+		<string id="CGFR_1ZWhgRlk" text="Tempo wzrostu dzieci. 1 = normalne tempo; 2 = dwukrotnie szybsze; 3 = trzykrotnie szybsze tempo wzrostu itd. Wartości poniżej 1 spowalniają wzrost. [Domyślnie: 2]" />
+		<string id="CGFR_xJ1yLMuy" text="Wpływ tylko na dzieci klanu gracza" />
+		<string id="CGFR_IOUT6bW1" text="Mod wpływa tylko na tempo wzrostu dzieci klanu gracza. Jeśli poniższa opcja 'Wpływ tylko na dzieci gracza' jest również włączona, ta opcja nie będzie działać. Ignorowane, gdy opcja „Wpływaj na wszystkich” jest włączona. [Domyślnie: fałsz]" />
 		<string id="CGFR_88NRzszQ" text="Wpływ tylko na dzieci gracza" />
-		<string id="CGFR_s9e0XtHk" text="Mod wpływa tylko na tempo wzrostu dzieci gracza. [Domyślnie: fałsz]" />
+		<string id="CGFR_s9e0XtHk" text="Mod wpływa tylko na tempo wzrostu dzieci gracza. Ignorowane, gdy opcja „Wpływaj na wszystkich” jest włączona. [Domyślnie: fałsz]" />
 		<string id="CGFR_MYAPs8YR" text="Natychmiastowy wzrost dzieci" />
 		<string id="CGFR_vMl3gSRM" text="Dzieci natychmiast dorosną. [Domyślnie: fałsz]" />
 		<string id="CGFR_fdWNNbDe" text="Wpływ na wszystkich" />
-		<string id="CGFR_XFONu6ZR" text="Tempo wzrostu wpływa na wszystkie dzieci i wszystkich dorosłych. Użyj opcji poniżej, aby chronić głównego bohatera. [Domyślnie: fałsz]" />
+		<string id="CGFR_XFONu6ZR" text="Tempo wzrostu wpływa na WSZYSTKIE dzieci ORAZ wszystkich dorosłych (zastępuje opcje tylko gracza/klanu dla dzieci). Użyj opcji 'Wyklucz głównego bohatera ze starzenia dorosłych' poniżej, aby chronić głównego bohatera. [Domyślnie: fałsz]" />
 		<string id="CGFR_kYpzWk1A" text="Wyklucz głównego bohatera ze starzenia dorosłych" />
 		<string id="CGFR_qJk7L9rN" text="Gdy opcja „Wpływaj na wszystkich” jest włączona, główny bohater jest wykluczony z przyspieszonego starzenia. [Domyślnie: fałsz]" />
-		<string id="CGFR_IXejEQz9" text="Losowe cechy" />
-		<string id="CGFR_LAO16M20" text="Losowe cechy dla dzieci gracza" />
-		<string id="CGFR_7aDvIEFA" text="Włącza losowe cechy dla dzieci gracza. [Domyślnie: fałsz]" />
-		<string id="CGFR_P7mRMhWb" text="Szansa na cechę" />
-		<string id="CGFR_eF4AlwLL" text="Szansa, że dzieci zdobędą losową cechę (w procentach). [Domyślnie: 5]" />
-		<string id="CGFR_RoM13YnQ" text="Dni między dodaniem kolejnej cechy" />
-		<string id="CGFR_nOUVxHZI" text="Ile dni musi minąć od ostatnio dodanej cechy, zanim będzie można dodać kolejną? Pamiętaj, że aby dodać kolejną cechę, musi zostać spełniona wartość 'Szansa na cechę'. [Domyślnie: 10]" />
 		<string id="CGFR_vF2aVt8N" text="Czas trwania ciąży (Harmony Patch)" />
 		<string id="CGFR_daNt7nlf" text="Włącz regulowany czas trwania ciąży" />
-		<string id="CGFR_WcwRhJm0" text="Musi być włączone, aby poniższy suwak działał. Ta funkcja włączy Harmony Postfix Patch, więc sprawdź, czy inne mody, które regulują czas trwania ciąży, nie powodują konfliktów. Może inny mod już to robi. [Domyślnie: fałsz]" />
+		<string id="CGFR_WcwRhJm0" text="Musi być włączone, aby poniższy suwak działał. Ta funkcja stosuje łatkę Harmony Postfix do DefaultPregnancyModel.PregnancyDurationInDays, więc przed włączeniem sprawdź inne mody, które regulują czas trwania ciąży. [Domyślnie: fałsz]" />
 		<string id="CGFR_yvgrrQcd" text="Dostosuj czas trwania ciąży" />
 		<string id="CGFR_DlU01AjN" text="Dostosuj liczbę dni potrzebnych do narodzin dzieci. [Domyślnie: 36]" />
-		<string id="CGFR_DBnFt8A9" text="Sprawdzanie liczby cech dziecka" />
-		<string id="CGFR_kJimhLwp" text="Ile cech musi mieć dziecko, aby ten mod przestał sprawdzać, czy można dodać nową cechę? [Domyślnie: 3]" />
-		<string id="CGFR_xJ1yLMuy" text="Wpływ tylko na dzieci klanu gracza" />
-		<string id="CGFR_IOUT6bW1" text="Mod wpływa tylko na tempo wzrostu dzieci klanu gracza. Jeśli poniższa opcja 'Wpływ tylko na dzieci gracza' jest również włączona, ta opcja nie będzie działać. [Domyślnie: fałsz]" />
+		<string id="CGFR_Tq4nW8z" text="Ustawienia techniczne" />
+		<string id="CGFR_hR2mK7d" text="Rejestrowanie do debugowania" />
+		<string id="CGFR_b9XvLp3" text="Rejestrowanie do debugowania (tylko w języku angielskim). [Domyślnie: wyłączone]" />
 	</strings>
 </base>
