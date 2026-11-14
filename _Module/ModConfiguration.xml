@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModConfiguration>
+    <ChildrenGrowthRateSettings>
+        <GrowthRate>2.0</GrowthRate>
+        <AffectOnlyPlayerClanChildren>false</AffectOnlyPlayerClanChildren>
+        <AffectOnlyPlayerChildren>false</AffectOnlyPlayerChildren>
+        <DoChildGrowToAdultInstantly>false</DoChildGrowToAdultInstantly>
+        <AffectEveryone>false</AffectEveryone>
+        <ExcludeMainHeroFromAdultAging>false</ExcludeMainHeroFromAdultAging>
+    </ChildrenGrowthRateSettings>
+    <PregnancyDurationSettings>
+        <EnablePregnancyDuration>false</EnablePregnancyDuration>
+        <AdjustPregnancyDuration>36</AdjustPregnancyDuration>
+    </PregnancyDurationSettings>
+    <TechnicalSettings>
+        <LoggingEnabled>false</LoggingEnabled>
+    </TechnicalSettings>
+</ModConfiguration>

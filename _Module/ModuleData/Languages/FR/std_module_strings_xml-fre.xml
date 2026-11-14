@@ -4,35 +4,27 @@
 		<tag language="Français" />
 	</tags>
 	<strings>
-		<string id="CGFR_ufs59VVy" text="Children Grow Faster Redux chargé avec succès." />
-		<string id="CGFR_S7CDl3Ac" text="{randomChild.Name} a obtenu le trait {randomTrait.Name} avec le niveau {randomTraitLevel} !" />
 		<string id="CGFR_YYayWvdK" text="Children Grow Faster Redux" />
 		<string id="CGFR_5GjemDpY" text="Paramètres du taux de croissance des enfants" />
 		<string id="CGFR_xpz8K0H5" text="Taux de croissance" />
-		<string id="CGFR_1ZWhgRlk" text="Taux de croissance des enfants. 1 = taux normal ; 2 = deux fois plus rapide ; 3 = trois fois plus rapide, et ainsi de suite. [Par défaut : 2]" />
+		<string id="CGFR_1ZWhgRlk" text="Taux de croissance des enfants. 1 = taux normal ; 2 = deux fois plus rapide ; 3 = trois fois plus rapide, et ainsi de suite. Les valeurs inférieures à 1 ralentissent la croissance. [Par défaut : 2]" />
+		<string id="CGFR_xJ1yLMuy" text="Affecter uniquement les enfants du clan du joueur" />
+		<string id="CGFR_IOUT6bW1" text="Le mod affecte uniquement le taux de croissance des enfants du clan du joueur. Si l'option « Affecter uniquement les enfants du joueur » ci-dessous est également activée, alors cette option ne fonctionnera pas. Ignoré lorsque « Affecter tout le monde » est activé. [Par défaut : faux]" />
 		<string id="CGFR_88NRzszQ" text="Affecter uniquement les enfants du joueur" />
-		<string id="CGFR_s9e0XtHk" text="Le mod affecte uniquement le taux de croissance des enfants du joueur. [Par défaut : faux]" />
+		<string id="CGFR_s9e0XtHk" text="Le mod affecte uniquement le taux de croissance des enfants du joueur. Ignoré lorsque « Affecter tout le monde » est activé. [Par défaut : faux]" />
 		<string id="CGFR_MYAPs8YR" text="Croissance instantanée des enfants" />
 		<string id="CGFR_vMl3gSRM" text="Les enfants grandiront instantanément jusqu'à l'âge adulte. [Par défaut : faux]" />
 		<string id="CGFR_fdWNNbDe" text="Affecter tout le monde" />
-		<string id="CGFR_XFONu6ZR" text="Le taux de croissance affecte tous les enfants et tous les adultes. Utilisez l'option ci-dessous pour protéger le héros principal. [Par défaut : faux]" />
+		<string id="CGFR_XFONu6ZR" text="Le taux de croissance affecte TOUS les enfants ET tous les adultes (remplace les options joueur/clan uniquement pour les enfants). Utilisez « Exclure le héros principal du vieillissement des adultes » ci-dessous pour protéger le héros principal. [Par défaut : faux]" />
 		<string id="CGFR_kYpzWk1A" text="Exclure le héros principal du vieillissement des adultes" />
 		<string id="CGFR_qJk7L9rN" text="Lorsque « Affecter tout le monde » est activé, exclut le héros principal du vieillissement accéléré. [Par défaut : faux]" />
-		<string id="CGFR_IXejEQz9" text="Traits aléatoires" />
-		<string id="CGFR_LAO16M20" text="Traits aléatoires pour les enfants du joueur" />
-		<string id="CGFR_7aDvIEFA" text="Active les traits aléatoires pour les enfants du joueur. [Par défaut : faux]" />
-		<string id="CGFR_P7mRMhWb" text="Probabilité de trait" />
-		<string id="CGFR_eF4AlwLL" text="Probabilité que les enfants obtiennent un trait aléatoire (en pourcentage). [Par défaut : 5]" />
-		<string id="CGFR_RoM13YnQ" text="Jours entre l'ajout du prochain trait" />
-		<string id="CGFR_nOUVxHZI" text="Combien de jours doivent s'écouler depuis le dernier trait ajouté avant de tenter d'ajouter le prochain trait ? Gardez à l'esprit que pour que le prochain trait soit ajouté, la valeur de 'Probabilité de trait' doit être atteinte. [Par défaut : 10]" />
 		<string id="CGFR_vF2aVt8N" text="Durée de la grossesse (Patch Harmony)" />
 		<string id="CGFR_daNt7nlf" text="Activer la durée de grossesse ajustable" />
-		<string id="CGFR_WcwRhJm0" text="Doit être activé pour que le curseur ci-dessous fonctionne. Cette fonctionnalité activera le patch Harmony Postfix, alors vérifiez avec vos autres mods qui ajustent la durée de la grossesse avant de l'activer. Peut-être qu'un autre mod fait déjà la même chose. [Par défaut : faux]" />
+		<string id="CGFR_WcwRhJm0" text="Doit être activé pour que le curseur ci-dessous fonctionne. Cette fonctionnalité applique un patch Harmony Postfix à DefaultPregnancyModel.PregnancyDurationInDays, alors vérifiez vos autres mods qui ajustent la durée de la grossesse avant de l'activer. [Par défaut : faux]" />
 		<string id="CGFR_yvgrrQcd" text="Ajuster la durée de la grossesse" />
 		<string id="CGFR_DlU01AjN" text="Ajustez le nombre de jours nécessaires pour que les enfants naissent. [Par défaut : 36]" />
-		<string id="CGFR_DBnFt8A9" text="Vérification du nombre de traits de l'enfant" />
-		<string id="CGFR_kJimhLwp" text="Combien de traits un enfant doit-il avoir pour que ce mod cesse de vérifier si un nouveau trait peut être ajouté ? [Par défaut : 3]" />
-		<string id="CGFR_xJ1yLMuy" text="Affecter uniquement les enfants du clan du joueur" />
-		<string id="CGFR_IOUT6bW1" text="Le mod affecte uniquement le taux de croissance des enfants du clan du joueur. Si l'option « Affecter uniquement les enfants du joueur » ci-dessous est également activée, alors cette option ne fonctionnera pas. [Par défaut : faux]" />
+		<string id="CGFR_Tq4nW8z" text="Paramètres techniques" />
+		<string id="CGFR_hR2mK7d" text="Journalisation pour le débogage" />
+		<string id="CGFR_b9XvLp3" text="Journalisation pour le débogage (anglais uniquement). [Par défaut : désactivé]" />
 	</strings>
 </base>
