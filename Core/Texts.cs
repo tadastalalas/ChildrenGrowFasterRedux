@@ -25,9 +25,9 @@ internal static class Texts
         public const string AffectEveryoneHint = "{=CGFR_XFONu6ZR}Growth rate affects ALL children AND all adults (overrides the Player/Clan-only toggles for children). Use 'Exclude Main Hero From Adult Aging' below to protect the main hero. [Default: false]";
         public const string ExcludeMainHeroFromAdultAging = "{=CGFR_kYpzWk1A}Exclude Main Hero From Adult Aging";
         public const string ExcludeMainHeroFromAdultAgingHint = "{=CGFR_qJk7L9rN}When Affect Everyone is enabled, exclude the main hero from accelerated aging. [Default: false]";
-        public const string GroupPregnancyDuration = "{=CGFR_vF2aVt8N}Pregnancy Duration (Harmony Patch)";
+        public const string GroupPregnancyDuration = "{=CGFR_vF2aVt8N}Pregnancy Duration";
         public const string EnablePregnancyDuration = "{=CGFR_daNt7nlf}Enable Adjustable Pregnancy Duration";
-        public const string EnablePregnancyDurationHint = "{=CGFR_WcwRhJm0}Must be enabled for the below slider to work. This feature applies a Harmony Postfix patch to DefaultPregnancyModel.PregnancyDurationInDays so please check with your other mods that adjust pregnancy duration before enabling it. [Default: false]";
+        public const string EnablePregnancyDurationHint = "{=CGFR_WcwRhJm0}Must be enabled for the below slider to work. If another mod also changes pregnancy duration, put this mod below it in the load order. [Default: false]";
         public const string AdjustPregnancyDuration = "{=CGFR_yvgrrQcd}Adjust Pregnancy Duration";
         public const string AdjustPregnancyDurationHint = "{=CGFR_DlU01AjN}Adjust the number of days it takes for children to be born. [Default: 36]";
         public const string GroupTechnical = "{=CGFR_Tq4nW8z}Technical settings";
