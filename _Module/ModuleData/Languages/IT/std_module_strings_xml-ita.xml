@@ -18,9 +18,9 @@
 		<string id="CGFR_XFONu6ZR" text="Il tasso di crescita influenza TUTTI i bambini E tutti gli adulti (sostituisce le opzioni solo giocatore/clan per i bambini). Usa 'Escludi l'eroe principale dall'invecchiamento adulto' qui sotto per proteggere l'eroe principale. [Predefinito: falso]" />
 		<string id="CGFR_kYpzWk1A" text="Escludi l'eroe principale dall'invecchiamento adulto" />
 		<string id="CGFR_qJk7L9rN" text="Quando «Influenza tutti» è attivo, esclude l'eroe principale dall'invecchiamento accelerato. [Predefinito: falso]" />
-		<string id="CGFR_vF2aVt8N" text="Durata della gravidanza (Patch Harmony)" />
+		<string id="CGFR_vF2aVt8N" text="Durata della gravidanza" />
 		<string id="CGFR_daNt7nlf" text="Abilita durata della gravidanza regolabile" />
-		<string id="CGFR_WcwRhJm0" text="Deve essere abilitato affinché il cursore sottostante funzioni. Questa funzione applica una patch Harmony Postfix a DefaultPregnancyModel.PregnancyDurationInDays, quindi controlla le altre mod che regolano la durata della gravidanza prima di abilitarla. [Predefinito: falso]" />
+		<string id="CGFR_WcwRhJm0" text="Deve essere abilitato affinché il cursore sottostante funzioni. Se un'altra mod modifica anch'essa la durata della gravidanza, posiziona questa mod sotto di essa nell'ordine di caricamento. [Predefinito: falso]" />
 		<string id="CGFR_yvgrrQcd" text="Regola la durata della gravidanza" />
 		<string id="CGFR_DlU01AjN" text="Regola il numero di giorni necessari per la nascita dei bambini. [Predefinito: 36]" />
 		<string id="CGFR_Tq4nW8z" text="Impostazioni tecniche" />

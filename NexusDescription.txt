@@ -3,7 +3,7 @@
 
 [color=#93c47d][size=3]Supported game versions: 1.5.7, 1.4.8, 1.4.7.[/size][/color]
 
-[img]https://i.ibb.co/7dPpL3BS/Child-Mod-Desc.png[/img][/center]
+[img]https://i.ibb.co/Z69h3XsZ/Child-Mod-Desc.png[/img][/center]
 
 [color=#ffff00][size=4]Features[/size][/color]
 [color=#ffd966]Plug and play: the defaults give a great experience without changing anything.[/color]
@@ -28,7 +28,7 @@ Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日�
 [color=#ffd966]Instant Children Growth[/color] - default [color=#e06666]off[/color]
 [color=#ffd966]Affect Everyone[/color] - default [color=#e06666]off[/color]
 [color=#ffd966]Exclude Main Hero From Adult Aging[/color] - default [color=#e06666]off[/color]
-[color=#6fa8dc]Pregnancy Duration (Harmony Patch)[/color]
+[color=#6fa8dc]Pregnancy Duration[/color]
 [color=#ffd966]Enable Adjustable Pregnancy Duration[/color] - default [color=#e06666]off[/color]
 [color=#ffd966]Adjust Pregnancy Duration[/color] - 1 to 100 days, default [color=#93c47d]36[/color]
 [color=#6fa8dc]Technical settings[/color]
@@ -43,8 +43,8 @@ Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日�
 [color=#ffff00][size=4]Compatibility[/size][/color]
 Can be added/removed [color=#93c47d]anytime[/color].
 Does [color=#93c47d]not add data[/color] to save game files.
-One small Harmony patch (pregnancy duration, only used when you turn it on); everything else uses campaign events.
-Other mods in your load order, such as Dramalord or Family Control, may change growth or pregnancy duration too.
+No Harmony patches: growth uses campaign events, and pregnancy duration works together with other mods' pregnancy changes.
+Other mods in your load order, such as Dramalord or Family Control, may change growth or pregnancy duration too. If you use their pregnancy duration, turn this mod's off; to use this mod's, put it below them.
 
 [color=#ffff00][size=4]Requirements[/size][/color]
 [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] - [color=#e06666]required[/color].
@@ -65,8 +65,8 @@ Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/colo
 [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
 Mount & Blade Modding community [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
 
-[color=#a4c2f4]Source On GitHub:[/color] [url=https://github.com/tadastalalas/ChildrenGrowFaster]https://github.com/tadastalalas/ChildrenGrowFaster[/url]
-[color=#a4c2f4]Issues, Suggestions & Other Miscellaneous:[/color] [url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
-[color=#a4c2f4]Comprehensive Bannerlord Modding Guide:[/color] [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
-[color=#a4c2f4]Other Mods:[/color] [url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
-[color=#a4c2f4]Support Me On:[/color] [url=https://ko-fi.com/tadasthelithuanian]https://ko-fi.com/tadasthelithuanian[/url] [color=#a4c2f4]or[/color] [url=https://paypal.me/tadastalalas]https://paypal.me/tadastalalas[/url]
+[color=#a4c2f4]Source On GitHub: [/color][url=https://github.com/tadastalalas/ChildrenGrowFasterRedux]https://github.com/tadastalalas/ChildrenGrowFaster[/url]
+[color=#a4c2f4]Issues, Suggestions & Other Miscellaneous: [/color][url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
+[color=#a4c2f4]Comprehensive Bannerlord Modding Guide: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
+[color=#a4c2f4]Other Mods: [/color][url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
+[color=#a4c2f4]Support Me On: [/color][url=https://ko-fi.com/tadasthelithuanian]https://ko-fi.com/tadasthelithuanian[/url][color=#a4c2f4] or [/color][url=https://paypal.me/tadastalalas]https://paypal.me/tadastalalas[/url]

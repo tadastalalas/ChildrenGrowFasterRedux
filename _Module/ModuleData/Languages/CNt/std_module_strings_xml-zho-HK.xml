@@ -18,9 +18,9 @@
 		<string id="CGFR_XFONu6ZR" text="成長速度影響所有兒童以及所有成年人（覆蓋針對兒童的「僅玩家/僅氏族」選項）。使用下方的「將主角排除在成年人老化之外」來保護主角。[默認值: 假]" />
 		<string id="CGFR_kYpzWk1A" text="將主角排除在成年人老化之外" />
 		<string id="CGFR_qJk7L9rN" text="啟用「影響所有人」時，主角不受加速老化影響。[默認值: 假]" />
-		<string id="CGFR_vF2aVt8N" text="懷孕時長（Harmony 補丁）" />
+		<string id="CGFR_vF2aVt8N" text="懷孕時長" />
 		<string id="CGFR_daNt7nlf" text="啟用可調節的懷孕時長" />
-		<string id="CGFR_WcwRhJm0" text="必須啟用此功能才能使用下面的滑塊。此功能會對 DefaultPregnancyModel.PregnancyDurationInDays 套用 Harmony Postfix 補丁，因此在啟用之前，請檢查是否有其他模組調整了懷孕時長。[默認值: 假]" />
+		<string id="CGFR_WcwRhJm0" text="必須啟用此功能才能使用下面的滑塊。如果其他模組也會調整懷孕時長，請在載入順序中將本模組放在其下方。[默認值: 假]" />
 		<string id="CGFR_yvgrrQcd" text="調整懷孕時長" />
 		<string id="CGFR_DlU01AjN" text="調整孩子出生所需的天數。[默認值: 36]" />
 		<string id="CGFR_Tq4nW8z" text="技術設定" />

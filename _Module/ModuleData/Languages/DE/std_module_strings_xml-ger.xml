@@ -18,9 +18,9 @@
 		<string id="CGFR_XFONu6ZR" text="Die Wachstumsrate beeinflusst ALLE Kinder UND alle Erwachsenen (überschreibt die Spieler-/Clan-Optionen für Kinder). Nutze 'Haupthelden vom Altern der Erwachsenen ausschließen' unten, um den Haupthelden zu schützen. [Standard: falsch]" />
 		<string id="CGFR_kYpzWk1A" text="Haupthelden vom Altern der Erwachsenen ausschließen" />
 		<string id="CGFR_qJk7L9rN" text="Wenn „Alle beeinflussen“ aktiviert ist, wird der Hauptheld vom beschleunigten Altern ausgenommen. [Standard: falsch]" />
-		<string id="CGFR_vF2aVt8N" text="Schwangerschaftsdauer (Harmony-Patch)" />
+		<string id="CGFR_vF2aVt8N" text="Schwangerschaftsdauer" />
 		<string id="CGFR_daNt7nlf" text="Anpassbare Schwangerschaftsdauer aktivieren" />
-		<string id="CGFR_WcwRhJm0" text="Muss aktiviert sein, damit der untenstehende Schieberegler funktioniert. Diese Funktion wendet einen Harmony-Postfix-Patch auf DefaultPregnancyModel.PregnancyDurationInDays an. Überprüfen Sie daher vor der Aktivierung, ob andere Mods die Schwangerschaftsdauer anpassen. [Standard: falsch]" />
+		<string id="CGFR_WcwRhJm0" text="Muss aktiviert sein, damit der untenstehende Schieberegler funktioniert. Wenn eine andere Mod die Schwangerschaftsdauer ebenfalls ändert, platzieren Sie diese Mod in der Ladereihenfolge darunter. [Standard: falsch]" />
 		<string id="CGFR_yvgrrQcd" text="Schwangerschaftsdauer anpassen" />
 		<string id="CGFR_DlU01AjN" text="Passen Sie die Anzahl der Tage an, die für die Geburt von Kindern erforderlich sind. [Standard: 36]" />
 		<string id="CGFR_Tq4nW8z" text="Technische Einstellungen" />

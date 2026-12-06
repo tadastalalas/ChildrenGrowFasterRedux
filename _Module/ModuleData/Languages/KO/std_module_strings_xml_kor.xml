@@ -18,9 +18,9 @@
 		<string id="CGFR_XFONu6ZR" text="성장 속도는 모든 아이들과 모든 성인들에게 영향을 미칩니다(아이들에 대한 플레이어/씨족 전용 옵션보다 우선합니다). 주인공을 보호하려면 아래의 '주인공을 성인 노화에서 제외'를 사용하세요. [기본값: 거짓]" />
 		<string id="CGFR_kYpzWk1A" text="주인공을 성인 노화에서 제외" />
 		<string id="CGFR_qJk7L9rN" text="'모두에게 영향'이 활성화된 경우 주인공은 가속 노화에서 제외됩니다. [기본값: 거짓]" />
-		<string id="CGFR_vF2aVt8N" text="임신 기간 (Harmony 패치)" />
+		<string id="CGFR_vF2aVt8N" text="임신 기간" />
 		<string id="CGFR_daNt7nlf" text="조정 가능한 임신 기간 활성화" />
-		<string id="CGFR_WcwRhJm0" text="아래 슬라이더가 작동하려면 활성화해야 합니다. 이 기능은 DefaultPregnancyModel.PregnancyDurationInDays에 Harmony Postfix 패치를 적용하므로, 활성화하기 전에 임신 기간을 조정하는 다른 모드를 확인하세요. [기본값: 거짓]" />
+		<string id="CGFR_WcwRhJm0" text="아래 슬라이더가 작동하려면 활성화해야 합니다. 다른 모드도 임신 기간을 변경하는 경우, 로드 순서에서 이 모드를 그 아래에 배치하세요. [기본값: 거짓]" />
 		<string id="CGFR_yvgrrQcd" text="임신 기간 조정" />
 		<string id="CGFR_DlU01AjN" text="아이들이 태어나기까지 필요한 일수를 조정합니다. [기본값: 36]" />
 		<string id="CGFR_Tq4nW8z" text="기술 설정" />

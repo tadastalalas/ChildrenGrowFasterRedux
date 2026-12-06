@@ -18,9 +18,9 @@
 		<string id="CGFR_XFONu6ZR" text="Growth rate affects ALL children AND all adults (overrides the Player/Clan-only toggles for children). Use 'Exclude Main Hero From Adult Aging' below to protect the main hero. [Default: false]" />
 		<string id="CGFR_kYpzWk1A" text="Exclude Main Hero From Adult Aging" />
 		<string id="CGFR_qJk7L9rN" text="When Affect Everyone is enabled, exclude the main hero from accelerated aging. [Default: false]" />
-		<string id="CGFR_vF2aVt8N" text="Pregnancy Duration (Harmony Patch)" />
+		<string id="CGFR_vF2aVt8N" text="Pregnancy Duration" />
 		<string id="CGFR_daNt7nlf" text="Enable Adjustable Pregnancy Duration" />
-		<string id="CGFR_WcwRhJm0" text="Must be enabled for the below slider to work. This feature applies a Harmony Postfix patch to DefaultPregnancyModel.PregnancyDurationInDays so please check with your other mods that adjust pregnancy duration before enabling it. [Default: false]" />
+		<string id="CGFR_WcwRhJm0" text="Must be enabled for the below slider to work. If another mod also changes pregnancy duration, put this mod below it in the load order. [Default: false]" />
 		<string id="CGFR_yvgrrQcd" text="Adjust Pregnancy Duration" />
 		<string id="CGFR_DlU01AjN" text="Adjust the number of days it takes for children to be born. [Default: 36]" />
 		<string id="CGFR_Tq4nW8z" text="Technical settings" />

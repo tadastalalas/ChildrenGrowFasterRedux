@@ -18,9 +18,9 @@
 		<string id="CGFR_XFONu6ZR" text="Tempo wzrostu wpływa na WSZYSTKIE dzieci ORAZ wszystkich dorosłych (zastępuje opcje tylko gracza/klanu dla dzieci). Użyj opcji 'Wyklucz głównego bohatera ze starzenia dorosłych' poniżej, aby chronić głównego bohatera. [Domyślnie: fałsz]" />
 		<string id="CGFR_kYpzWk1A" text="Wyklucz głównego bohatera ze starzenia dorosłych" />
 		<string id="CGFR_qJk7L9rN" text="Gdy opcja „Wpływaj na wszystkich” jest włączona, główny bohater jest wykluczony z przyspieszonego starzenia. [Domyślnie: fałsz]" />
-		<string id="CGFR_vF2aVt8N" text="Czas trwania ciąży (Harmony Patch)" />
+		<string id="CGFR_vF2aVt8N" text="Czas trwania ciąży" />
 		<string id="CGFR_daNt7nlf" text="Włącz regulowany czas trwania ciąży" />
-		<string id="CGFR_WcwRhJm0" text="Musi być włączone, aby poniższy suwak działał. Ta funkcja stosuje łatkę Harmony Postfix do DefaultPregnancyModel.PregnancyDurationInDays, więc przed włączeniem sprawdź inne mody, które regulują czas trwania ciąży. [Domyślnie: fałsz]" />
+		<string id="CGFR_WcwRhJm0" text="Musi być włączone, aby poniższy suwak działał. Jeśli inny mod również zmienia czas trwania ciąży, umieść ten mod poniżej niego w kolejności ładowania. [Domyślnie: fałsz]" />
 		<string id="CGFR_yvgrrQcd" text="Dostosuj czas trwania ciąży" />
 		<string id="CGFR_DlU01AjN" text="Dostosuj liczbę dni potrzebnych do narodzin dzieci. [Domyślnie: 36]" />
 		<string id="CGFR_Tq4nW8z" text="Ustawienia techniczne" />

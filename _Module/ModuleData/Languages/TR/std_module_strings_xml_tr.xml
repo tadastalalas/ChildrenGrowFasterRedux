@@ -18,9 +18,9 @@
 		<string id="CGFR_XFONu6ZR" text="Büyüme hızı TÜM çocukları VE tüm yetişkinleri etkiler (çocuklar için yalnızca oyuncu/klan seçeneklerini geçersiz kılar). Ana kahramanı korumak için aşağıdaki 'Ana Kahramanı Yetişkin Yaşlanmasından Hariç Tut' seçeneğini kullanın. [Varsayılan: yanlış]" />
 		<string id="CGFR_kYpzWk1A" text="Ana Kahramanı Yetişkin Yaşlanmasından Hariç Tut" />
 		<string id="CGFR_qJk7L9rN" text="«Herkesi Etkile» etkinleştirildiğinde ana kahraman hızlandırılmış yaşlanmadan hariç tutulur. [Varsayılan: yanlış]" />
-		<string id="CGFR_vF2aVt8N" text="Hamilelik Süresi (Harmony Yaması)" />
+		<string id="CGFR_vF2aVt8N" text="Hamilelik Süresi" />
 		<string id="CGFR_daNt7nlf" text="Ayarlanabilir Hamilelik Süresini Etkinleştir" />
-		<string id="CGFR_WcwRhJm0" text="Aşağıdaki kaydırıcının çalışması için etkinleştirilmelidir. Bu özellik DefaultPregnancyModel.PregnancyDurationInDays üzerine bir Harmony Postfix yaması uygular, bu nedenle etkinleştirmeden önce hamilelik süresini ayarlayan diğer modlarınızı kontrol edin. [Varsayılan: yanlış]" />
+		<string id="CGFR_WcwRhJm0" text="Aşağıdaki kaydırıcının çalışması için etkinleştirilmelidir. Başka bir mod da hamilelik süresini değiştiriyorsa, bu modu yükleme sırasında onun altına yerleştirin. [Varsayılan: yanlış]" />
 		<string id="CGFR_yvgrrQcd" text="Hamilelik Süresini Ayarla" />
 		<string id="CGFR_DlU01AjN" text="Çocukların doğması için gereken gün sayısını ayarlayın. [Varsayılan: 36]" />
 		<string id="CGFR_Tq4nW8z" text="Teknik ayarlar" />

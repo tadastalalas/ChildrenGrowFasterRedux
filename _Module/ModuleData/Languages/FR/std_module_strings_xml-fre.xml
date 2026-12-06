@@ -18,9 +18,9 @@
 		<string id="CGFR_XFONu6ZR" text="Le taux de croissance affecte TOUS les enfants ET tous les adultes (remplace les options joueur/clan uniquement pour les enfants). Utilisez « Exclure le héros principal du vieillissement des adultes » ci-dessous pour protéger le héros principal. [Par défaut : faux]" />
 		<string id="CGFR_kYpzWk1A" text="Exclure le héros principal du vieillissement des adultes" />
 		<string id="CGFR_qJk7L9rN" text="Lorsque « Affecter tout le monde » est activé, exclut le héros principal du vieillissement accéléré. [Par défaut : faux]" />
-		<string id="CGFR_vF2aVt8N" text="Durée de la grossesse (Patch Harmony)" />
+		<string id="CGFR_vF2aVt8N" text="Durée de la grossesse" />
 		<string id="CGFR_daNt7nlf" text="Activer la durée de grossesse ajustable" />
-		<string id="CGFR_WcwRhJm0" text="Doit être activé pour que le curseur ci-dessous fonctionne. Cette fonctionnalité applique un patch Harmony Postfix à DefaultPregnancyModel.PregnancyDurationInDays, alors vérifiez vos autres mods qui ajustent la durée de la grossesse avant de l'activer. [Par défaut : faux]" />
+		<string id="CGFR_WcwRhJm0" text="Doit être activé pour que le curseur ci-dessous fonctionne. Si un autre mod modifie aussi la durée de la grossesse, placez ce mod en dessous de lui dans l'ordre de chargement. [Par défaut : faux]" />
 		<string id="CGFR_yvgrrQcd" text="Ajuster la durée de la grossesse" />
 		<string id="CGFR_DlU01AjN" text="Ajustez le nombre de jours nécessaires pour que les enfants naissent. [Par défaut : 36]" />
 		<string id="CGFR_Tq4nW8z" text="Paramètres techniques" />

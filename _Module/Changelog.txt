@@ -1,3 +1,8 @@
+CGFR v1.5.7.1 :
+
+- Adjustable pregnancy duration now also works when another mod changes pregnancy. If both set a duration, put this mod below the other one in the load order.
+- The settings group "Pregnancy Duration (Harmony Patch)" is now called "Pregnancy Duration".
+
 CGFR v1.5.7.0 :
 
 - Updated for game version 1.5.7. One download now works for game versions 1.5.7, 1.4.8 and 1.4.7.
