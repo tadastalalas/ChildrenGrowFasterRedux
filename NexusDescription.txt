@@ -24,7 +24,8 @@
 [color=#6fa8dc]   Does it work without other mods or War Sails? [/color][color=#93c47d]Yes.[/color] It needs nothing else.
 [color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] Only mods that also change [color=#e06666]growth or pregnancy duration[/color] overlap with it, see "Compatibility". If you see something strange with another mod, tell me.
 
-[color=#ffff00][size=4]What's new in v1.5.7.3 (since v1.5.7.2)[/size][/color]
+[color=#ffff00][size=4]What's new in v1.5.7.4 (since v1.5.7.2)[/size][/color]
+[color=#93c47d]   Fixed: the game stopped at launch when Mod Configuration Menu was not installed. It is optional again.[/color]
 [color=#ffd966]   Better Simplified and Traditional Chinese translations by Cartoonist57.[/color]
 
 [color=#ffff00][size=4]Features[/size][/color]

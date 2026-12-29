@@ -1,3 +1,7 @@
+CGFR v1.5.7.4 :
+
+- Fixed: the game stopped at launch when Mod Configuration Menu was not installed. The mod works without it again, with the settings in ModConfiguration.xml.
+
 CGFR v1.5.7.3 :
 
 - Updated Simplified Chinese and Traditional Chinese translations by Cartoonist57.

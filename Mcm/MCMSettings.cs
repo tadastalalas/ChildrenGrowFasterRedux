@@ -1,11 +1,12 @@
 using ChildrenGrowFasterRedux.Core;
+using ChildrenGrowFasterRedux.Data;
 using MCM.Abstractions.Attributes;
 using MCM.Abstractions.Attributes.v2;
 using MCM.Abstractions.Base.Global;
 
-namespace ChildrenGrowFasterRedux.Data;
+namespace ChildrenGrowFasterRedux.Mcm;
 
-// Used only when MCM is loaded. The only file that may use MCM types.
+// Compiled into ChildrenGrowFasterRedux.MCM.dll (Mcm.targets), which is loaded only when MCM is active. MCM types belong only in this folder.
 internal class MCMSettings : AttributeGlobalSettings<MCMSettings>
 {
     // Released Id: changing it resets every player's saved settings.

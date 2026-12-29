@@ -1,7 +1,5 @@
 using System;
 using System.IO;
-using System.Reflection;
-using System.Runtime.CompilerServices;
 using System.Text;
 using System.Xml;
 using System.Xml.Linq;
@@ -14,43 +12,41 @@ namespace ChildrenGrowFasterRedux.Core;
 // The only place mod code reads settings from. MCM loaded -> MCM. MCM not loaded -> ModConfiguration.xml.
 internal static class ModSettings
 {
-    private const string McmAssemblyName = "MCMv5";
-
     private static ModConfiguration _xml = new();
     private static XmlSerializer? _serializer;
-    private static bool _useMcm;
+    private static McmBridge? _mcm;
 
-    internal static float GrowthRate => _useMcm ? McmGrowthRate() : _xml.ChildrenGrowthRateSettings.GrowthRate;
+    internal static float GrowthRate => _mcm != null ? _mcm.GrowthRate() : _xml.ChildrenGrowthRateSettings.GrowthRate;
 
-    internal static bool AffectOnlyPlayerClanChildren => _useMcm ? McmAffectOnlyPlayerClanChildren() : _xml.ChildrenGrowthRateSettings.AffectOnlyPlayerClanChildren;
+    internal static bool AffectOnlyPlayerClanChildren => _mcm != null ? _mcm.AffectOnlyPlayerClanChildren() : _xml.ChildrenGrowthRateSettings.AffectOnlyPlayerClanChildren;
 
-    internal static bool AffectOnlyPlayerChildren => _useMcm ? McmAffectOnlyPlayerChildren() : _xml.ChildrenGrowthRateSettings.AffectOnlyPlayerChildren;
+    internal static bool AffectOnlyPlayerChildren => _mcm != null ? _mcm.AffectOnlyPlayerChildren() : _xml.ChildrenGrowthRateSettings.AffectOnlyPlayerChildren;
 
-    internal static bool DoChildGrowToAdultInstantly => _useMcm ? McmDoChildGrowToAdultInstantly() : _xml.ChildrenGrowthRateSettings.DoChildGrowToAdultInstantly;
+    internal static bool DoChildGrowToAdultInstantly => _mcm != null ? _mcm.DoChildGrowToAdultInstantly() : _xml.ChildrenGrowthRateSettings.DoChildGrowToAdultInstantly;
 
-    internal static bool AffectEveryone => _useMcm ? McmAffectEveryone() : _xml.ChildrenGrowthRateSettings.AffectEveryone;
+    internal static bool AffectEveryone => _mcm != null ? _mcm.AffectEveryone() : _xml.ChildrenGrowthRateSettings.AffectEveryone;
 
-    internal static bool ExcludeMainHeroFromAdultAging => _useMcm ? McmExcludeMainHeroFromAdultAging() : _xml.ChildrenGrowthRateSettings.ExcludeMainHeroFromAdultAging;
+    internal static bool ExcludeMainHeroFromAdultAging => _mcm != null ? _mcm.ExcludeMainHeroFromAdultAging() : _xml.ChildrenGrowthRateSettings.ExcludeMainHeroFromAdultAging;
 
-    internal static bool EnablePregnancyDuration => _useMcm ? McmEnablePregnancyDuration() : _xml.PregnancyDurationSettings.EnablePregnancyDuration;
+    internal static bool EnablePregnancyDuration => _mcm != null ? _mcm.EnablePregnancyDuration() : _xml.PregnancyDurationSettings.EnablePregnancyDuration;
 
-    internal static int AdjustPregnancyDuration => _useMcm ? McmAdjustPregnancyDuration() : _xml.PregnancyDurationSettings.AdjustPregnancyDuration;
+    internal static int AdjustPregnancyDuration => _mcm != null ? _mcm.AdjustPregnancyDuration() : _xml.PregnancyDurationSettings.AdjustPregnancyDuration;
 
-    internal static bool LoggingEnabled => _useMcm ? McmLoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
+    internal static bool LoggingEnabled => _mcm != null ? _mcm.LoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
 
     private static XmlSerializer Serializer => _serializer ??= new XmlSerializer(typeof(ModConfiguration));
 
     // Called on every campaign start.
     internal static void Reload()
     {
-        _useMcm = false;
+        _mcm = null;
         _xml = new ModConfiguration();
 
-        if (IsMcmLoaded())
+        if (McmBridge.Current is { } mcm)
         {
-            if (McmHasSettings())
+            if (mcm.HasSettings())
             {
-                _useMcm = true;
+                _mcm = mcm;
                 return;
             }
 
@@ -59,49 +55,6 @@ internal static class ModSettings
 
         _xml = LoadFromFile();
     }
-
-    private static bool IsMcmLoaded()
-    {
-        Assembly[] assemblies = AppDomain.CurrentDomain.GetAssemblies();
-        for (int i = 0; i < assemblies.Length; i++)
-        {
-            if (assemblies[i].GetName().Name == McmAssemblyName) return true;
-        }
-
-        return false;
-    }
-
-    // Every method that touches MCMSettings must be NoInlining and may only be called when MCM is loaded.
-    // Otherwise the game tries to load MCM's classes and crashes when MCM is not installed.
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmHasSettings() => MCMSettings.Instance != null;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static float McmGrowthRate() => MCMSettings.Instance?.GrowthRate ?? ModConfiguration.GrowthRateDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmAffectOnlyPlayerClanChildren() => MCMSettings.Instance?.AffectOnlyPlayerClanChildren ?? ModConfiguration.AffectOnlyPlayerClanChildrenDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmAffectOnlyPlayerChildren() => MCMSettings.Instance?.AffectOnlyPlayerChildren ?? ModConfiguration.AffectOnlyPlayerChildrenDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmDoChildGrowToAdultInstantly() => MCMSettings.Instance?.DoChildGrowToAdultInstantly ?? ModConfiguration.DoChildGrowToAdultInstantlyDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmAffectEveryone() => MCMSettings.Instance?.AffectEveryone ?? ModConfiguration.AffectEveryoneDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmExcludeMainHeroFromAdultAging() => MCMSettings.Instance?.ExcludeMainHeroFromAdultAging ?? ModConfiguration.ExcludeMainHeroFromAdultAgingDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmEnablePregnancyDuration() => MCMSettings.Instance?.EnablePregnancyDuration ?? ModConfiguration.EnablePregnancyDurationDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static int McmAdjustPregnancyDuration() => MCMSettings.Instance?.AdjustPregnancyDuration ?? ModConfiguration.AdjustPregnancyDurationDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmLoggingEnabled() => MCMSettings.Instance?.LoggingEnabled ?? ModConfiguration.LoggingEnabledDefault;
 
     private static ModConfiguration LoadFromFile()
     {
