@@ -24,9 +24,8 @@
 [color=#6fa8dc]   Does it work without other mods or War Sails? [/color][color=#93c47d]Yes.[/color] It needs nothing else.
 [color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] Only mods that also change [color=#e06666]growth or pregnancy duration[/color] overlap with it, see "Compatibility". If you see something strange with another mod, tell me.
 
-[color=#ffff00][size=4]What's new in v1.5.7.2 (since v1.5.7.1)[/size][/color]
-[color=#ffd966]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
-[color=#93c47d]   Harmony is no longer needed.[/color]
+[color=#ffff00][size=4]What's new in v1.5.7.3 (since v1.5.7.2)[/size][/color]
+[color=#ffd966]   Better Simplified and Traditional Chinese translations by Cartoonist57.[/color]
 
 [color=#ffff00][size=4]Features[/size][/color]
 [color=#6fa8dc][size=3]Growth rate[/size][/color]
@@ -44,8 +43,9 @@
 [color=#6fa8dc][size=3]Pregnancy duration[/size][/color]
 [color=#ffd966]   Set how many days a pregnancy lasts, from 1 to 100. This is off by default.[/color]
 
-[center][color=#6fa8dc][size=4]Additional languages included (using AI translation)[/size][/color]
-Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日本語, 한국어, Polski, Русский, Español (LA), Türkçe[/center]
+[center][color=#6fa8dc][size=4]Additional languages included (no extra file needed)[/size][/color]
+Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日本語, 한국어, Polski, Русский, Español (LA), Türkçe
+简体中文 and 繁體中文 by [url=https://www.nexusmods.com/profile/Cartoonist57]Cartoonist57[/url], the others using AI translation.[/center]
 
 [color=#ffff00][size=4]Settings[/size][/color]
 [color=#6fa8dc]Children Growth Rate Settings[/color]
@@ -87,6 +87,7 @@ Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日�
    Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]ChildrenGrowFasterRedux[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
 
 [color=#a4c2f4]General Credits:[/color]
+   Thanks to [url=https://www.nexusmods.com/profile/Cartoonist57]Cartoonist57[/url] for the Simplified and Traditional Chinese translations.
    Thanks to [url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url], who made the extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
    Thanks to [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
    Thanks to the Mount & Blade Modding community and its [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].

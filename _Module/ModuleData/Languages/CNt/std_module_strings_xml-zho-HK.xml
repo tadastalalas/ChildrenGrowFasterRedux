@@ -4,25 +4,25 @@
 		<tag language="繁體中文" />
 	</tags>
 	<strings>
-		<string id="CGFR_YYayWvdK" text="兒童快速成長 重製版" />
-		<string id="CGFR_5GjemDpY" text="兒童成長速度設置" />
-		<string id="CGFR_xpz8K0H5" text="成長率" />
-		<string id="CGFR_1ZWhgRlk" text="兒童的生長速度。 1 = 正常速率； 2 = 速度快兩倍； 3 = 成長率快三倍，以此類推。小於 1 的數值會減慢成長。 [預設值：2]" />
-		<string id="CGFR_xJ1yLMuy" text="僅影響玩家氏族的孩子" />
-		<string id="CGFR_IOUT6bW1" text="模組僅影響玩家氏族孩子的成長速度。如果下方「僅影響玩家的孩子」選項也啟用，則此選項將不起作用。啟用「影響所有人」時此選項會被忽略。[預設值: 假]" />
+		<string id="CGFR_YYayWvdK" text="兒童快速成長 Redux" />
+		<string id="CGFR_5GjemDpY" text="兒童成長速度設定" />
+		<string id="CGFR_xpz8K0H5" text="成長速率" />
+		<string id="CGFR_1ZWhgRlk" text="兒童的成長速率。1 = 正常速率；2 = 兩倍速；3 = 三倍速，以此類推。小於 1 的數值會減慢成長。[ 預設：2 ]" />
+		<string id="CGFR_xJ1yLMuy" text="僅影響玩家家族的孩子" />
+		<string id="CGFR_IOUT6bW1" text="模組僅影響玩家家族孩子的成長速率。若同時啟用下方的「僅影響玩家的孩子」選項，則此選項不會生效。啟用「影響所有人」時會忽略此選項。[ 預設：停用 ]" />
 		<string id="CGFR_88NRzszQ" text="僅影響玩家的孩子" />
-		<string id="CGFR_s9e0XtHk" text="模組僅影響玩家孩子的成長速度。啟用「影響所有人」時此選項會被忽略。[默認值: 假]" />
-		<string id="CGFR_MYAPs8YR" text="兒童即時成長" />
-		<string id="CGFR_vMl3gSRM" text="兒童將立即成長為成年人。[默認值: 假]" />
+		<string id="CGFR_s9e0XtHk" text="模組僅影響玩家孩子的成長速率。啟用「影響所有人」時會忽略此選項。[ 預設：停用 ]" />
+		<string id="CGFR_MYAPs8YR" text="兒童立即成長" />
+		<string id="CGFR_vMl3gSRM" text="兒童會立即長大成人。[ 預設：停用 ]" />
 		<string id="CGFR_fdWNNbDe" text="影響所有人" />
-		<string id="CGFR_XFONu6ZR" text="成長速度影響所有兒童以及所有成年人（覆蓋針對兒童的「僅玩家/僅氏族」選項）。使用下方的「將主角排除在成年人老化之外」來保護主角。[默認值: 假]" />
-		<string id="CGFR_kYpzWk1A" text="將主角排除在成年人老化之外" />
-		<string id="CGFR_qJk7L9rN" text="啟用「影響所有人」時，主角不受加速老化影響。[默認值: 假]" />
+		<string id="CGFR_XFONu6ZR" text="成長速率會影響所有兒童與所有成年人（兒童的「僅影響玩家／玩家家族的孩子」選項會失效）。可用下方的「排除主角的成年後老化」來保護主角。[ 預設：停用 ]" />
+		<string id="CGFR_kYpzWk1A" text="排除主角的成年後老化" />
+		<string id="CGFR_qJk7L9rN" text="啟用「影響所有人」時，讓主角不受加速老化影響。[ 預設：停用 ]" />
 		<string id="CGFR_vF2aVt8N" text="懷孕時長" />
-		<string id="CGFR_daNt7nlf" text="啟用可調節的懷孕時長" />
-		<string id="CGFR_WcwRhJm0" text="必須啟用此功能才能使用下面的滑塊。如果其他模組也會調整懷孕時長，請在載入順序中將本模組放在其下方。[默認值: 假]" />
+		<string id="CGFR_daNt7nlf" text="啟用可調整的懷孕時長" />
+		<string id="CGFR_WcwRhJm0" text="必須啟用，下方的滑桿才會生效。若有其他模組也會調整懷孕時長，請在載入順序中將本模組放在其下方。[ 預設：停用 ]" />
 		<string id="CGFR_yvgrrQcd" text="調整懷孕時長" />
-		<string id="CGFR_DlU01AjN" text="調整孩子出生所需的天數。[默認值: 36]" />
+		<string id="CGFR_DlU01AjN" text="調整孩子出生所需的天數。[ 預設：36 ]" />
 		<string id="CGFR_Tq4nW8z" text="技術設定" />
 		<string id="CGFR_hR2mK7d" text="除錯日誌" />
 		<string id="CGFR_b9XvLp3" text="除錯日誌（僅限英文）。[ 預設：停用 ]" />
