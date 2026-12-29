@@ -1,3 +1,8 @@
+CGFR v1.5.7.2 :
+
+- This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
+- Harmony is no longer needed.
+
 CGFR v1.5.7.1 :
 
 - Adjustable pregnancy duration now also works when another mod changes pregnancy. If both set a duration, put this mod below the other one in the load order.
