@@ -5,26 +5,26 @@
 	</tags>
 	<strings>
 		<string id="CGFR_YYayWvdK" text="儿童快速成长 Redux" />
-		<string id="CGFR_5GjemDpY" text="儿童成长速度设定" />
+		<string id="CGFR_5GjemDpY" text="儿童成长速度设置" />
 		<string id="CGFR_xpz8K0H5" text="成长速率" />
-		<string id="CGFR_1ZWhgRlk" text="儿童的成长速率。1 = 正常速率；2 = 两倍速；3 = 三倍速，以此类推。小于 1 的数值会减慢成长。[ 预设：2 ]" />
+		<string id="CGFR_1ZWhgRlk" text="儿童的成长速率。1 = 正常速率；2 = 两倍速；3 = 三倍速，以此类推。小于 1 的数值会减慢成长。[ 默认：2 ]" />
 		<string id="CGFR_xJ1yLMuy" text="仅影响玩家家族的孩子" />
-		<string id="CGFR_IOUT6bW1" text="模组仅影响玩家家族孩子的成长速率。若同时启用下方的「仅影响玩家的孩子」选项，则此选项不会生效。启用「影响所有人」时会忽略此选项。[ 预设：停用 ]" />
+		<string id="CGFR_IOUT6bW1" text="模组仅影响玩家家族孩子的成长速率。若同时启用下方的“仅影响玩家的孩子”选项，则此选项不会生效。启用“影响所有人”时会忽略此选项。[ 默认：禁用 ]" />
 		<string id="CGFR_88NRzszQ" text="仅影响玩家的孩子" />
-		<string id="CGFR_s9e0XtHk" text="模组仅影响玩家孩子的成长速率。启用「影响所有人」时会忽略此选项。[ 预设：停用 ]" />
+		<string id="CGFR_s9e0XtHk" text="模组仅影响玩家孩子的成长速率。启用“影响所有人”时会忽略此选项。[ 默认：禁用 ]" />
 		<string id="CGFR_MYAPs8YR" text="儿童立即成长" />
-		<string id="CGFR_vMl3gSRM" text="儿童会立即长大成人。[ 预设：停用 ]" />
+		<string id="CGFR_vMl3gSRM" text="儿童会立即长大成人。[ 默认：禁用 ]" />
 		<string id="CGFR_fdWNNbDe" text="影响所有人" />
-		<string id="CGFR_XFONu6ZR" text="成长速率会影响所有儿童与所有成年人（儿童的「仅影响玩家／玩家家族的孩子」选项会失效）。可用下方的「排除主角的成年后老化」来保护主角。[ 预设：停用 ]" />
+		<string id="CGFR_XFONu6ZR" text="成长速率会影响所有儿童与所有成年人（儿童的“仅影响玩家／玩家家族的孩子”选项会失效）。可用下方的“排除主角的成年后老化”来保护主角。[ 默认：禁用 ]" />
 		<string id="CGFR_kYpzWk1A" text="排除主角的成年后老化" />
-		<string id="CGFR_qJk7L9rN" text="启用「影响所有人」时，让主角不受加速老化影响。[ 预设：停用 ]" />
+		<string id="CGFR_qJk7L9rN" text="启用“影响所有人”时，让主角不受加速老化影响。[ 默认：禁用 ]" />
 		<string id="CGFR_vF2aVt8N" text="怀孕时长" />
 		<string id="CGFR_daNt7nlf" text="启用可调整的怀孕时长" />
-		<string id="CGFR_WcwRhJm0" text="必须启用，下方的滑杆才会生效。若有其他模组也会调整怀孕时长，请在载入顺序中将本模组放在其下方。[ 预设：停用 ]" />
+		<string id="CGFR_WcwRhJm0" text="必须启用，下方的滑杆才会生效。若有其他模组也会调整怀孕时长，请在载入顺序中将本模组放在其下方。[ 默认：禁用 ]" />
 		<string id="CGFR_yvgrrQcd" text="调整怀孕时长" />
-		<string id="CGFR_DlU01AjN" text="调整孩子出生所需的天数。[ 预设：36 ]" />
-		<string id="CGFR_Tq4nW8z" text="技术设定" />
-		<string id="CGFR_hR2mK7d" text="除错日志" />
-		<string id="CGFR_b9XvLp3" text="除错日志（仅限英文）。[ 预设：停用 ]" />
+		<string id="CGFR_DlU01AjN" text="调整孩子出生所需的天数。[ 默认：36 ]" />
+		<string id="CGFR_Tq4nW8z" text="技术设置" />
+		<string id="CGFR_hR2mK7d" text="调试日志" />
+		<string id="CGFR_b9XvLp3" text="调试日志（仅限英文）。[ 默认：禁用 ]" />
 	</strings>
 </base>
